@@ -23,7 +23,13 @@ Problems I found in the data or in my own method, how I noticed them, what I did
 | 10 | The fallers' average freedom change was driven by one country (Afghanistan, −0.49) | Looking at the 16 fallers one by one (Q7 check A) | Counted the share of countries where each factor improved, not only the average change (Q7 check B) | Pattern holds: freedom improved in 97% of risers vs 36% of fallers |
 | 11 | My first count counted missing values as "not improved", and the groups had different sizes (34, 52, 16) | Reviewing the query logic | Used the average of 1/0 with NULL for missing values, which gives a percentage | Fallers' freedom: 31% → 36% on the correct base |
 
-## 3. Limitations (can't be fixed with this data)
+## 3. Dashboard (Tableau)
+
+| # | Problem | How I found it | Fix | Check |
+|---|---------|----------------|-----|-------|
+| 12 | Tableau's map couldn't place one country: the data calls it "Taiwan Province of China", but Tableau's map only knows "Taiwan" | The "1 unknown" indicator on the world map | Matched it to Taiwan with *Edit Locations* | 0 unknown countries on the map |
+
+## 4. Limitations (can't be fixed with this data)
 
 - **2020 survey change:** in many countries, interviews moved from face to face to phone, which may change who was reached. 2020 results are treated with caution.
 - **Overlapping events:** the "after COVID" years (2022–23) also include high inflation and the war in Ukraine, so later falls can't be blamed on COVID alone.
@@ -32,7 +38,7 @@ Problems I found in the data or in my own method, how I noticed them, what I did
 - **Correlation, not cause:** the data shows what changed together, not what caused what.
 - **Small groups:** several subregions have only 1–3 countries, and the "big fall" group has 16. Results for these are examples, not proof.
 
-## 4. Tool lessons (SQLite / DB Browser)
+## 5. Tool lessons (SQLite / DB Browser)
 
 - **Two kinds of saving:** *Write Changes* saves the data. Saving the SQL file saves the code. One doesn't do the other.
 - **INSERT is not safe to rerun:** it adds a new row every time. UPDATE is safe, because a rename that already happened matches nothing.

@@ -4,6 +4,8 @@ An analysis of World Happiness Report data (2005–2023, 165 countries) in SQLit
 
 For each question I wrote a prediction before running the query, then recorded the result, whether the prediction held, and the limits of the result.
 
+**Interactive dashboard:** [World Happiness 2005–2023 on Tableau Public](https://public.tableau.com/app/profile/rugile.klabyte/viz/WorldHappiness20052023/Overview)
+
 ## Questions
 
 | # | Question |
@@ -39,6 +41,7 @@ The happiness score is the average answer to "imagine a ladder from 0 (worst pos
 |------|------------------|
 | `01_cleaning.sql` | Every change made to the data, with checks that prove each change worked |
 | `02_analysis.sql` | All questions: prediction, query, result, finding and notes |
+| `03_tableau_export.sql` | The views prepared for the Tableau dashboard: one detailed table (country × year, with regions) and one summary per crisis |
 | `issues_log.md` | Every data problem and method decision: how I found it, what I did, how I checked it |
 
 **To reproduce:** download both data files (the happiness CSV is public domain, so a copy is included in this repo; the region file is linked above), import them into DB Browser for SQLite as tables `happiness` and `region`, run `01_cleaning.sql` from top to bottom (step 3 is done in the Modify Table window), then run the queries in `02_analysis.sql`.
@@ -67,4 +70,4 @@ The full list is in [issues_log.md](issues_log.md).
 
 ## Tools
 
-SQLite · DB Browser for SQLite
+SQLite · DB Browser for SQLite · Tableau Public
