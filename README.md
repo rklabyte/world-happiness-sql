@@ -1,4 +1,4 @@
-# World Happiness Analysis (SQL)
+# World Happiness Analysis (SQL + Tableau)
 
 An analysis of World Happiness Report data (2005–2023, 165 countries) in SQLite. I looked at who became happier or less happy since 2008, how the 2008 financial crisis and COVID hit different parts of the world, and what changed alongside the biggest rises and falls.
 
